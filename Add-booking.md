@@ -12,4 +12,4 @@ This page allows you till fill out a booking of a costumer.
 
 6.Allows you to add the customer email.
 
-7.The button at the bottom of when click will submit all the add information on the page
+7.The button at the bottom of when click will submit all the add information on the   page
