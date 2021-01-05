@@ -9,4 +9,4 @@ This is formatted in the app.js
 
 > 3.Add booking page
 
-Note: it does not contain an edit as that with an _id with can be found in show bookings
+Note: it does not contain an edit as that which an _id with can be found in show bookings
