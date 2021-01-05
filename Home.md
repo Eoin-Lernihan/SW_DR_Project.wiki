@@ -1,4 +1,4 @@
-# Welcome to the SW_DR_Project wiki!
+# Welcome to restaurants booking management system
 
 This page has a slogan for the restaurants, a picture and a reservation
 
