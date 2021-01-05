@@ -1,6 +1,6 @@
 This is formatted in the app.js
 
- 1.It was the restaurant Name
+ 1.It has the restaurant Name
 
 2.It allows you to access
 > 1.Home page
