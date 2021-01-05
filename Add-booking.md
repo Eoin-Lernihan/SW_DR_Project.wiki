@@ -1,4 +1,4 @@
-This page allows you till fill out a booking.
+# This page allows you till fill out a booking.
 
 Allows you to add the customer name for the booking.
 
